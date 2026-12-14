@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root{--bg:#0b0e14;--panel:#141a24;--panel2:#1b2330;--text:#f4f5f7;--muted:#929bab;--line:rgba(255,255,255,.09);--yellow:#f2c94c;--display:'Space Grotesk',sans-serif;--body:'DM Sans',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body)}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+.home-page,.detail-page{min-height:100vh;overflow:hidden}
+.topbar{height:78px;max-width:1220px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;font:700 14px var(--display);letter-spacing:2px}
+.brand-symbol{font-size:26px;color:#ed5b5b}
+.topbar-caption,.eyebrow{font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}
+.hero{max-width:1220px;min-height:440px;margin:auto;padding:70px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.eyebrow{margin:0 0 17px}
+.status-dot{display:inline-block;width:7px;height:7px;background:#68d6a0;border-radius:50%;margin-right:7px;box-shadow:0 0 10px #68d6a0}
+.hero h1{font:700 clamp(45px,6vw,72px)/1.04 var(--display);letter-spacing:-3px;margin:0 0 18px}
+.hero h1 span{color:var(--yellow)}
+.hero-description{max-width:420px;color:var(--muted);font-size:14px;line-height:1.8}
+.hero-button{display:inline-flex;gap:24px;align-items:center;margin-top:20px;padding:14px 18px;background:var(--yellow);color:#171717;border-radius:6px;font-size:12px;font-weight:800}
+.hero-button span{font-size:17px}
+.hero-art{height:330px;display:grid;place-items:center;position:relative}
+.hero-circle{position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:50%}
+.circle-back{width:360px;height:360px;border-style:dashed}
+.circle-front{width:270px;height:270px}
+.pokeball{width:205px;height:205px;border:9px solid #272d38;border-radius:50%;position:relative;overflow:hidden;transform:rotate(-18deg);background:linear-gradient(to bottom,#e95058 0 47%,#272d38 47% 53%,#e9ebef 53%)}
+.pokeball-line{position:absolute;top:calc(50% - 6px);height:12px;left:0;right:0;background:#272d38}
+.pokeball-center{position:absolute;width:65px;height:65px;border:10px solid #272d38;border-radius:50%;background:#eee;top:calc(50% - 32px);left:calc(50% - 32px);z-index:1;display:grid;place-items:center}
+.pokeball-center span{width:25px;height:25px;background:#fff;border-radius:50%}
+.hero-star{position:absolute;color:var(--yellow);font-size:30px}
+.star-a{right:12%;top:35px}.star-b{left:10%;bottom:40px;font-size:38px}
+.hero-index{position:absolute;bottom:0;right:10%;font:600 10px var(--display);letter-spacing:2px;color:#737d8e}
+.catalogue{max-width:1220px;margin:auto;padding:45px 28px 90px}
+.section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:25px}
+.section-heading .eyebrow{margin-bottom:8px}
+.section-heading h2{font:700 34px var(--display);margin:0;letter-spacing:-1px}
+.section-heading h2 span{color:var(--yellow)}
+.count-label{font-size:12px;color:var(--muted)}
+.search-bar{height:52px;display:flex;align-items:center;gap:12px;padding:0 16px;background:var(--panel);border:1px solid var(--line);border-radius:7px}
+.search-icon{font-size:25px;color:#929bab;transform:rotate(-20deg)}
+.search-bar input{width:100%;border:0;outline:0;background:transparent;color:var(--text);font-size:12px}
+.search-bar input::placeholder{color:#737d8c}
+.search-bar button{border:0;background:transparent;color:var(--muted);font-size:22px}
+.pokemon-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:23px}
+.pokemon-card{position:relative;min-width:0;padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:9px;transition:transform .2s,border-color .2s,background .2s}
+.pokemon-card:hover{transform:translateY(-5px);border-color:rgba(242,201,76,.42);background:#19212d}
+.card-number{font:600 10px var(--display);color:#8992a2}
+.pokemon-art{height:145px;display:grid;place-items:center}
+.pokemon-art img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 10px rgba(0,0,0,.25));transition:transform .2s}
+.pokemon-card:hover .pokemon-art img{transform:scale(1.07)}
+.pokemon-card h2{font:600 15px var(--display);text-transform:capitalize;margin:0 0 10px}
+.type-list{display:flex;flex-wrap:wrap;gap:6px}
+.type{padding:5px 9px;border-radius:5px;color:white;background:#555;font-size:9px;font-weight:700;text-transform:capitalize}
+.type-normal{background:#898766}.type-fire{background:#c9682d}.type-water{background:#4c75c7}.type-electric{background:#b99b27;color:#171717}.type-grass{background:#579b3c}.type-ice{background:#5eaaa6}.type-fighting{background:#a52a26}.type-poison{background:#87358a}.type-ground{background:#b2913f}.type-flying{background:#8170c1}.type-psychic{background:#c34370}.type-bug{background:#82931c}.type-rock{background:#94812d}.type-ghost{background:#5d477c}.type-dragon{background:#5930c7}.type-dark{background:#574438}.type-steel{background:#77778d}.type-fairy{background:#b66f94}
+.card-arrow{display:block;margin-top:13px;padding-top:10px;border-top:1px solid var(--line);font-size:10px;color:var(--muted)}
+.pokemon-card:hover .card-arrow{color:var(--yellow)}
+.loading,.empty-state{min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--muted)}
+.loading-ball{width:42px;height:42px;border:4px solid #343c4a;border-top-color:#e95058;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading p,.empty-state p{font-size:12px}
+.empty-state>div{font:700 48px var(--display);color:#505a6b}
+.empty-state h3{color:var(--text);margin:8px 0 0}
+.empty-state button{border:0;background:none;color:var(--yellow);font-size:12px}
+.error-box{margin-top:20px;padding:15px;background:#482a30;color:#ffc2c2;border-radius:7px;font-size:13px}
+.footer{max-width:1220px;margin:auto;border-top:1px solid var(--line);padding:24px 28px 32px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:10px}
+.footer a:not(.brand){color:var(--yellow)}
+.detail-page{background:radial-gradient(ellipse at 75% 20%,rgba(225,70,75,.09),transparent 36%),var(--bg)}
+.detail-topbar{max-width:1100px}
+.back-link{font-size:12px;color:var(--muted)}
+.back-link:hover{color:var(--yellow)}
+.detail-container{max-width:1000px;margin:50px auto 90px;padding:0 28px}
+.detail-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px}
+.detail-heading .eyebrow{margin-bottom:8px}
+.detail-heading h1{font:700 clamp(38px,5vw,55px) var(--display);text-transform:capitalize;letter-spacing:-2px;margin:0}
+.detail-number{font:600 12px var(--display);color:var(--muted);margin:7px 0}
+.favorite-button{padding:11px 14px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--muted);font-size:11px}
+.favorite-button.favorite-active{color:var(--yellow);border-color:rgba(242,201,76,.4)}
+.detail-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}
+.detail-image-panel{min-height:430px;position:sticky;top:20px;display:grid;place-items:center;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#202a38,#121721)}
+.detail-image-panel img{width:90%;max-height:380px;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 20px 18px rgba(0,0,0,.3))}
+.detail-image-orbit{position:absolute;width:300px;height:300px;border:1px solid rgba(255,255,255,.08);border-radius:50%}
+.detail-content{padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:11px}
+.detail-content h2{font:600 17px var(--display);margin:0 0 14px}
+.detail-types{margin-bottom:16px}
+.description{font-size:13px;line-height:1.8;color:#aab1be;margin:0}
+.measurements{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.measurements div{padding:12px 9px;background:var(--panel2);border-radius:6px;display:flex;flex-direction:column;gap:7px}
+.measurements span{font-size:9px;color:var(--muted)}
+.measurements strong{font:600 12px var(--display)}
+.detail-content .subheading{margin-top:25px;padding-top:19px;border-top:1px solid var(--line)}
+.stats-list{display:flex;flex-direction:column;gap:12px}
+.stat-row{display:grid;grid-template-columns:100px 28px 1fr;align-items:center;gap:9px;font-size:10px}
+.stat-row>span{color:var(--muted);text-transform:capitalize}
+.stat-row strong{font-family:var(--display)}
+.stat-track{height:5px;background:#303846;border-radius:9px;overflow:hidden}
+.stat-track span{height:100%;display:block;background:linear-gradient(90deg,#e4a83f,#f2d05a);border-radius:9px}
+.abilities{display:flex;flex-wrap:wrap;gap:7px}
+.abilities span{padding:8px 10px;border-radius:5px;background:var(--panel2);color:#c1c7d1;text-transform:capitalize;font-size:10px}
+.not-found{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:25px}
+.not-found>span{font:700 70px var(--display);color:var(--yellow)}
+.not-found h1{font:700 30px var(--display)}
+.not-found p{color:var(--muted);font-size:13px}
+.not-found a{margin-top:15px;color:var(--yellow);font-size:13px}
+@media(max-width:950px){.pokemon-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:700px){.topbar{height:68px;padding:0 18px}.topbar-caption{font-size:8px}.hero{padding:55px 22px 25px;grid-template-columns:1fr}.hero h1{font-size:54px}.hero-art{height:280px}.circle-back{width:300px;height:300px}.circle-front{width:230px;height:230px}.pokeball{width:170px;height:170px}.catalogue{padding:38px 18px 65px}.section-heading{align-items:flex-start;flex-direction:column;gap:6px}.section-heading h2{font-size:30px}.count-label{margin:0}.pokemon-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pokemon-art{height:125px}.footer{padding:22px 18px}.detail-container{margin:35px auto 60px;padding:0 18px}.detail-layout{grid-template-columns:1fr;gap:16px}.detail-image-panel{min-height:300px;position:relative;top:auto}.detail-image-panel img{max-height:270px}.detail-content{padding:19px}}
+@media(max-width:380px){.hero h1{font-size:46px}.measurements{grid-template-columns:1fr}.detail-heading{align-items:flex-start;gap:8px}.favorite-button{font-size:10px}}
